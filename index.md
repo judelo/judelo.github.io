@@ -8,7 +8,7 @@ header-img: "img/HomeImage.jpeg"
 
 Julie Delon, Professeure CNU 26
 
-[DMA](https://www.math.ens.psl.eu/) (UMR CNRS 8553)
+Directrice adjointe du [DMA](https://www.math.ens.psl.eu/) (UMR CNRS 8553)
 
 Département de mathématiques et applications,
 ENS Paris, 45 rue d'Ulm, 75005 Paris, France 
