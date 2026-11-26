@@ -6,13 +6,16 @@ header-img: "img/backBlue.png"
 
 ### Current supervisions
 
-* Emile Pierret, Post-doc (09/2025 --)
 * Samuel Boïté, PhD student (10/2025), co-dir with Kimia Nadjahi
 * Valentine Tosel, PhD student (10/2025), co-dir with Nicolas Papadakis	
-* Anatole Gallouet, Post-doc (06/2024 --), co-dir with Julie Digne and Nicolas Bonneel 
+* Damien Rouchouse, PhD student (10/2026), co-director with Gabriel Peyré
+* Nina Vesseron, Post-doc (11/2026), with Kimia Nadjahi and Nicolas Papadakis	
+* Minh-Hai Nguyen, Post-doc (01/2027)
 
 
 ### Former students (PhD, Post-Docs, Engineers)
+* Anatole Gallouet, Post-doc (06/2024 12/2025), co-dir with Julie Digne and Nicolas Bonneel 
+* Emile Pierret, Post-doc (09/2025 08/2026)
 * [Eloi Tanguy](https://eloitanguy.github.io/), PhD student (09/2022-11/2025), co-dir with Agnès Desolneux
 * Keanu Sisouk, PhD student (11/2021-11/2025), co-dir. with Julien Tierny
 * Antoine Salmona, musician and post-doc at IRCAM. PhD 09/2020-12/2023, co-dir. with Agnès  Desolneux
