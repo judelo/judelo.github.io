@@ -13,24 +13,24 @@ header-img: "img/backBlue.png"
 * Minh-Hai Nguyen, Post-doc (01/2027)
 
 
-### Former students (PhD, Post-Docs, Engineers)
-* Anatole Gallouet, Post-doc (06/2024 12/2025), co-dir with Julie Digne and Nicolas Bonneel 
-* Emile Pierret, Post-doc (09/2025 08/2026)
-* [Eloi Tanguy](https://eloitanguy.github.io/), PhD student (09/2022-11/2025), co-dir with Agnès Desolneux
-* Keanu Sisouk, PhD student (11/2021-11/2025), co-dir. with Julien Tierny
-* Antoine Salmona, musician and post-doc at IRCAM. PhD 09/2020-12/2023, co-dir. with Agnès  Desolneux
-* Lucia Bouza, Research engineer (12/2021-12/2023)
-* Antoine Monod, Research Engineer at Go Pro France. PhD 12/2019-2023,
+### Former students (PhD, Post-Docs, Engineers) and their current positions
+* Anatole Gallouet, Associate Professor. Post-doc (2024-2025), co-dir with Julie Digne and Nicolas Bonneel 
+* Emile Pierret, Math teacher in high school. Post-doc (2025-2026)
+* [Eloi Tanguy](https://eloitanguy.github.io/), CNRS researcher since 10/2026. PhD (09/2022-11/2025), co-dir with Agnès Desolneux
+* Keanu Sisouk, Research Engineer. PhD student (2021-2025), co-dir. with Julien Tierny
+* Antoine Salmona, musician and post-doc at IRCAM. PhD 2020-2023, co-dir. with Agnès  Desolneux
+* Lucia Bouza, Research engineer (2021-2023)
+* Antoine Monod, Research Engineer at Go Pro France. PhD 2019-2023,
   co-dir. with Thomas Veit / Matias Tassano / Eva Coupeté (CIFRE with GoPro)
-* Rémi Laumont, post-doc Copenhagen. PhD student (09/2019-2022),
+* Rémi Laumont, Research Engineer at EDF. PhD student (2019-2022),
   co-dir. with Andrés Almansa, Valentin de Bortoli and Marcelo Pereyra
-* [Alexandre Saint-Dizier](http://www.math-info.univ-paris5.fr/~adizier/), ATER. PhD student (2017-2020), co-dir. with Charles Bouveyron
+* [Alexandre Saint-Dizier](http://www.math-info.univ-paris5.fr/~adizier/), [Troubafour](https://letroubafour.fr/). PhD student (2017-2020), co-dir. with Charles Bouveyron
 * [Mariano Rodriguez](https://rdguez-mariano.github.io/), Research Engineer at [Powder](https://powder.gg/pc). PhD  2016-2020, co-dir. with Jean-Michel Morel
 * [Matias Tassano](https://m-tassano.github.io/index.html), Research Engineer at [META](https://about.facebook.com/meta/). PhD 2016-2019, co-dir. with Thomas Veit (CIFRE with GoPro)
 * [Antoine Houdard](https://houdard.wp.imt.fr/), Research Engineer at [Ubisoft](https://www.ubisoft.com/fr-fr/). PhD 2015-2018, with Andrés Almansa
 * [Daisuke Sakurai](https://www.lip6.fr/actualite/personnes-fiche.php?ident=D1708), Associate Professor, Kyushu University. Post-doc 2016-2017, co-dir. with Julien Tierny
 * [Noura Faraj](https://www.lirmm.fr/~nfaraj/),  Associate Professor, Université de Montpellier. Research engineer 2016-2017, co-direction with Bruno Galerne
-* [Alasdair Newson](https://sites.google.com/site/alasdairnewson/), Associate Professor, Télécom ParisTech. Post-doc 2015-2016, co-dir. with Bruno Galerne
+* [Alasdair Newson](https://sites.google.com/site/alasdairnewson/), Professor, Université Paris Cité. Post-doc 2015-2016, co-dir. with Bruno Galerne
 * [Thierry Guillemot](https://nl.linkedin.com/in/tguillemot),
   Engineer at Morpheo. Research engineer for 6 months in 2015
 * Oriel Frigo,  Research Engineer at [AnotherBrain](https://anotherbrain.ai/#home). PhD 2013-2016, CIFRE with Technicolor, co-direction with Pierre Hellier and Neus Sabater
